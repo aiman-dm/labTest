@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/aiman/AppData/Roaming/Claude/local-agent-mode-sessions/skills-plugin/a739cdd9-f0d2-4f72-b666-1281e65e5f60/4e4bf87c-f1c3-4eed-8f26-11bfc9931a6a/skills/docx/**)",
+      "Bash(python -c \"import sys; sys.path.insert\\(0,'scripts'\\); from office.unpack import main\")"
+    ]
+  }
+}
